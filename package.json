@@ -1,0 +1,25 @@
+{
+  "name": "mission-control",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/propertyloanwizard-coder/mission-control.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/propertyloanwizard-coder/mission-control/issues"
+  },
+  "homepage": "https://github.com/propertyloanwizard-coder/mission-control#readme",
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  }
+}
